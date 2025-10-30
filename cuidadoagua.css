@@ -1,0 +1,62 @@
+:root{
+  --brand:#e3b1c8;     
+  --brand-2:#c999af;     
+  --ink:#fdcae1;         
+  --muted:#6b7280;       
+}
+html{scroll-behavior:smooth}
+body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans"; color:var(--ink)}
+.navbar{box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.navbar .nav-link{font-weight:600}
+.brand-gradient{background:linear-gradient(120deg,var(--brand),var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero{background: radial-gradient(1200px 400px at 20% -10%, rgba(108,92,231,.12), transparent 60%),
+               radial-gradient(1200px 400px at 100% 0%, rgba(0,206,201,.10), transparent 60%)}
+.badge-soft{background:rgba(108,92,231,.1); color:var(--brand); border:1px solid rgba(108,92,231,.2)}
+.section-title{font-weight:800; letter-spacing:.3px}
+.lead-muted{color:var(--muted)}
+.card-hover{transition:transform .15s ease, box-shadow .15s ease}
+.card-hover:hover{transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,.08)}
+.tool-logo{width:28px; height:28px; object-fit:contain; filter:grayscale(20%)}
+.example-img{border-radius:1rem}
+.footer{color:#94a3b8}
+.shadow-soft{box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.rounded-2xl{border-radius:1rem}
+
+.active .nav-link, .nav-link.active{color:var(--brand)!important}
+
+.herramienta-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+h2{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: #5086c1;
+}
+
+p{
+    text-align: center;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   color: black;
+}
+
+.card-img-top {
+  width: 200px;
+  height: 100px;
+  margin: 20px auto 10px;
+  display: block;
+  object-fit: contain;
+  align-content: center;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #444;
+  text-align: justify;
+}
+
+.herramienta-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
